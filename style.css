@@ -1,0 +1,116 @@
+
+      .card-img-fixed {
+        height: 200px;
+        object-fit: cover;
+      }
+      .carousel-img-fixed {
+        max-height: 500px;
+        object-fit: cover;
+      }
+
+      #light.btn-light {
+        color: #ffc107;
+        border-color: #ffc107;
+        background-color: #fffbe6;
+        transition: all 0.3s ease;
+      }
+      #light.btn-light:hover {
+        background-color: #ffc107;
+        color: white;
+        border-color: #ffc107;
+      }
+
+      #dark.btn-dark {
+        background-color: #343a40;
+        border-color: #343a40;
+        color: #135291;
+        transition: all 0.3s ease;
+      }
+      #dark.btn-dark:hover {
+        background-color: #23272b;
+        border-color: #23272b;
+        color: white;
+      }
+
+      body.bg-dark #light.btn-light {
+        color: #ffc107;
+        background-color: #2a2a2a;
+        border-color: #ffc107;
+      }
+      body.bg-dark #light.btn-light:hover {
+        background-color: #ffc107;
+        color: #2a2a2a;
+      }
+      
+      .profile-img-container {
+        width: 200px; 
+        height: 200px;
+        margin: 0 auto 20px auto; 
+      }
+      @media (min-width: 768px) {
+        .text-md-start {
+          text-align: left !important;
+        }
+        .text-md-center {
+          text-align: center !important;
+        }
+        .profile-img-container {
+          margin: 0 0 0 auto; 
+        }
+      }
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.box {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.gallery {
+  flex: 1;
+  text-align: center;
+}
+
+.gallery h2 {
+  margin-top: 0;
+}
+
+.gallery-images {
+  display: flex;
+  flex-wrap: wrap;     
+  justify-content: center;
+  gap: 15px;            
+  margin-top: 15px;
+}
+
+.gallery-images img {
+  width: 45%;           
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  object-fit: cover;
+}
+
+/* === DARK MODE GLOBAL === */
+body.dark-mode {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+}
+
+/* Gallery image border */
+body.dark-mode .gallery-images img {
+  border-color: #000000ff;
+}
+
+body.dark-mode .bg-schedule img {
+  color: #000000;
+}
